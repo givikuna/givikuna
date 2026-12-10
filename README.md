@@ -48,6 +48,13 @@
 - [comp-prog](https://github.com/givikuna/comp-prog): answers to some programming challenges I've done
 - [ru-cs214](https://github.com/givikuna/ru-cs214): projects for a systems programming course taken at rutgers
 
+## tech stack:
+
+I use a variety of programming languages, mostly because I really enjoy using them.
+mainly: typescript, livescript, racket, rust, elvish, nushell, go, groovy, java, python, elm, nix
+
+I do also like to use for the sake of the fun (but not often): haskell, idris, c, odin, curry, common lisp
+
 <!--
 
 - [mwaune](https://github.com/givikuna/mwaune): book-reading and management software in tauri and svelte (WIP)
