@@ -28,10 +28,14 @@
 - [gh-api-cli](https://github.com/givikuna/gh-api-cli): github api cli interface in haskell (Mostly Complete, WiP)
 - [aigest](https://github.com/givikuna/aigest): git repo ingestion tool written in groovy (Complete, Active Dev)
 - [gitboy](https://github.com/givikuna/gitboy): declarative repository management tool in rust (Complete, Active Dev)
+- [zptr](https://github.com/givikuna/zptr): shell utility written in ruby for jumping around your file system faster (Complete, Active Dev)
+- [mwaune](https://github.com/givikuna/mwaune): personal library hosting platform via git for my collection of books as pdfs written in rust & svelte (WiP)
+- [xiu](https://github.com/givikuna/xiu): shell utility for switching between project devboxes efficiently and declaratively, written in teal (WiP)
 
 ### Flakes
 - [ysyldur](https://github.com/givikuna/ysyldur): a nix flake for managing linux kernel parameters, sysctls, kernel variants and versions for NixOS systems (Complete)
 - [gvpkgs](https://github.com/givikuna/gvpkgs): nix package repository for testing future packages for nixpkgs and version updates (Complete, Active Dev)
+- [ygrps](https://github.com/givikuna/ygrps): system for managing nix host groups for large multi-host nix configurations (Complete)
 - [mkScript](https://github.com/givikuna/nix-mkScript): nix script-creation flake for flake environments (Complete)
 - [nixtants](https://github.com/givikuna/nixtants): nix flake for free-form nix constants management (Complete)
 
@@ -41,6 +45,8 @@
 
 ### School
 - [acrithis](https://github.com/givikuna/acrithis): nix-inspired immutable database for lean4 proofs as a knowledge base for LLMs doing math proofs, written in rust (WiP)
+- [comp-prog](https://github.com/givikuna/comp-prog): answers to some programming challenges I've done
+- [ru-cs214](https://github.com/givikuna/ru-cs214): projects for a systems programming course taken at rutgers
 
 <!--
 
