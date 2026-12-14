@@ -30,9 +30,9 @@
 - [gitboy](https://github.com/givikuna/gitboy): declarative repository management tool in rust (Complete, Active Dev)
 - [zptr](https://github.com/givikuna/zptr): shell utility written in ruby for jumping around your file system faster (Complete, Active Dev)
 - [mwaune](https://github.com/givikuna/mwaune): personal library hosting platform via git for my collection of books as pdfs written in rust & svelte (WiP)
-- [xiu](https://github.com/givikuna/xiu): shell utility for switching between project devboxes efficiently and declaratively, written in teal (WiP)
+- [xiu](https://github.com/givikuna/xiu): shell utility for switching between project devboxes efficiently and declaratively, written in purescript (WiP)
 - [narancia](https://github.com/givikuna/narancia): shell utility for printing out filetrees written in LiveScript (WiP)
-- [orthos](https://github.com/givikuna/orthos): javascript/liverscript utility library for lists, strings, types, io, math, and physics (Complete, Active Dev)
+- [orthos](https://github.com/givikuna/orthos): javascript/livescript utility library for lists, strings, types, io, math, and physics (Complete, Active Dev)
 
 ### Flakes
 - [ysyldur](https://github.com/givikuna/ysyldur): a nix flake for managing linux kernel parameters, sysctls, kernel variants and versions for NixOS systems (Complete)
