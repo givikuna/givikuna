@@ -17,51 +17,56 @@
 
 - rutgers 2028 (math&cs, physics minor)
 - see about me and my work at: [https://givikuna.github.io/](https://givikuna.github.io/)
-- founder at [Amphiseum](http://amphiseum.dev/)
+<!-- - working with [Amphiseum](http://amphiseum.dev/) -->
 
 ### Projects
-- [nixfiles](https://github.com/givikuna/nixfiles): personal multi-host nix config repo managing home servers, personal computers, and cloud servers.
-- [loid](https://github.com/Loid-Project/loid): multi-paradigm programming language implementing a dependent type system with oop principles, written in rust (WiP)
-- [nixp](https://github.com/givikuna/nixp): a lisp-like typed programming language that compiles to nix written in odin (WiP)
-- [ynternals](https://github.com/givikuna/ynternals): declarative symmetric-key encryption secrets management system for nixos (Complete, Active Dev)
-- [yqaris](https://github.com/givikuna/yqaris): git repository mirror backup service for nixos (WiP)
-- [gh-api-cli](https://github.com/givikuna/gh-api-cli): github api cli interface in haskell (Mostly Complete, WiP)
-- [aigest](https://github.com/givikuna/aigest): git repo ingestion tool written in groovy (Complete, Active Dev)
-- [gitboy](https://github.com/givikuna/gitboy): declarative repository management tool in rust (Complete, Active Dev)
-- [zptr](https://github.com/givikuna/zptr): shell utility written in ruby for jumping around your file system faster (Complete, Active Dev)
-- [mwaune](https://github.com/givikuna/mwaune): personal library hosting platform via git for my collection of books as pdfs written in rust & svelte (WiP)
-- [xiu](https://github.com/givikuna/xiu): shell utility for switching between project devboxes efficiently and declaratively, written in purescript (WiP)
-- [narancia](https://github.com/givikuna/narancia): shell utility for printing out filetrees written in LiveScript (WiP)
-- [orthos](https://github.com/givikuna/orthos): javascript/livescript utility library for lists, strings, types, io, math, and physics (Complete, Active Dev)
+- [loid](https://github.com/Loid-Project/loid): multi-paradigm programming language implementing a dependent type system with oop principles, written in rust (design)
+- [nixp](https://github.com/givikuna/nixp): a lisp-like typed programming language that compiles to nix written in odin (design)
+- [ynternals](https://github.com/givikuna/ynternals): declarative symmetric-key encryption secrets management system for nixos (stable)
+- [aigest](https://github.com/givikuna/aigest): git repo ingestion tool written in groovy (stable)
+- [mwaune](https://github.com/givikuna/mwaune): book reader using git forges as compressed & encrypted storage, written in rust/tauri & svelte/ts (alpha)
+- [orthos](https://github.com/givikuna/orthos): javascript/livescript utility library for lists, strings, types, io, math, and physics (alpha)
 
 ### Flakes
-- [ysyldur](https://github.com/givikuna/ysyldur): a nix flake for managing linux kernel parameters, sysctls, kernel variants and versions for NixOS systems (Complete)
-- [gvpkgs](https://github.com/givikuna/gvpkgs): nix package repository for testing future packages for nixpkgs and version updates (Complete, Active Dev)
-- [ygrps](https://github.com/givikuna/ygrps): system for managing nix host groups for large multi-host nix configurations (Complete)
-- [mkScript](https://github.com/givikuna/nix-mkScript): nix script-creation flake for flake environments (Complete)
-- [nixtants](https://github.com/givikuna/nixtants): nix flake for free-form nix constants management (Complete)
+- [nixfiles](https://github.com/givikuna/nixfiles): personal multi-host nix config repo managing home servers, personal computers, and cloud servers (evergreen).
+- [ysyldur](https://github.com/givikuna/ysyldur): a nix flake for managing linux kernel parameters, sysctls, kernel variants and versions for NixOS systems (active beta)
+- [gvpkgs](https://github.com/givikuna/gvpkgs): nix package repository for testing future packages for nixpkgs and version updates (active beta)
+- [ygrps](https://github.com/givikuna/ygrps): system for managing nix host groups for large multi-host nix configurations (stable)
+- [mkScript](https://github.com/givikuna/nix-mkScript): nix script-creation flake for flake environments (stable)
+- [gitboy](https://github.com/givikuna/gitboy): declarative repository management tool in rust (beta)
+- [nixtants](https://github.com/givikuna/nixtants): nix flake for free-form nix constants management (stable)
 
-### Web
-- [keti-portfolio](https://github.com/givikuna/keto-portfolio): photography portfolio website with a custom cms in typescript with astro/svelte frontend (Partially Complete, WiP)
-- [givikuna.github.io](https://github.com/givikuna/givikuna.github.io): personal portfolio website written in astro (Complete)
+### Shell Tools
+- [narancia](https://github.com/givikuna/narancia): shell utility for printing out filetrees written in LiveScript (design)
+- [xiu](https://github.com/givikuna/xiu): shell utility for switching between project devboxes efficiently and declaratively, written in purescript (design)
+- [zptr](https://github.com/givikuna/zptr): shell utility written in ruby for jumping around your file system faster (active beta)
+- [gh-api-cli](https://github.com/givikuna/gh-api-cli): github api cli interface in haskell (beta)
 
 ### School
-- [acrithis](https://github.com/givikuna/acrithis): nix-inspired immutable database for lean4 proofs as a knowledge base for LLMs doing math proofs, written in rust (WiP)
-- [comp-prog](https://github.com/givikuna/comp-prog): answers to some programming challenges I've done
-- [ru-cs214](https://github.com/givikuna/ru-cs214): projects for a systems programming course taken at rutgers
+- [acrithis](https://github.com/givikuna/acrithis): nix-inspired immutable database for lean4 proofs as a knowledge base for LLMs doing math proofs, written in rust (scaffold)
+- [comp-prog](https://github.com/givikuna/comp-prog): answers to some programming challenges I've done (evergreen)
+- [ru-cs214](https://github.com/givikuna/ru-cs214): projects for a systems programming course taken at rutgers (archived)
 
-## tech stack:
+### Web
+- [keti-portfolio](https://github.com/givikuna/keto-portfolio): photography portfolio website with a custom cms in typescript with astro/svelte frontend (alpha)
+- [givikuna.github.io](https://github.com/givikuna/givikuna.github.io): personal portfolio website written in astro (evergreen)
 
-I use a variety of programming languages, mostly because I really enjoy using them.
-mainly: typescript, livescript, racket, rust, elvish, nushell, go, groovy, java, python, elm, nix
-
-I do also like to use for the sake of the fun (but not often): haskell, idris, c, odin, curry, common lisp
+### Taxonomy
+- `design`: theory/spec only, no working code
+- `scaffold`: code exists, nothing works yet
+- `alpha`: runs, but incomplete, not yet daily-drivable
+- `beta`: usable, possibly missing some features, and not fully tested
+- `active beta`: usable, under very active dev and subject to many changes before stabilized
+- `stable`: works, maintained, tested, and versioned
+- `evergreen`: stable but intentionally always changing (living doc)
+- `dormant`: works, not actively maintained
+- `archived`: frozen
 
 <!--
 
-- [mwaune](https://github.com/givikuna/mwaune): book-reading and management software in tauri and svelte (WIP)
-- [wyrten](https://github.com/givikuna/wyrten): nixos local-ai orchestration tool (WIP)
 - [arkonavt](https://github.com/givikuna/arkonavt): terminal-based batteries included IDE in typescript (WIP)
+- [wyrten](https://github.com/givikuna/wyrten): nixos local-ai orchestration tool (WIP)
+- [yqaris](https://github.com/givikuna/yqaris): git repository mirror backup service for nixos (WiP)
 
 -->
 
