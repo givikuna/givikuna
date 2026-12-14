@@ -5,35 +5,37 @@
 <a href="https://codeberg.org/giviko"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Codeberg_Logo.svg/1280px-Codeberg_Logo.svg.png" width="25" height="25" alt="codeberg-logo"></a>&nbsp;
 <a href="https://www.linkedin.com/in/givi-tsvariani-072355169/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/1280px-LinkedIn_icon.svg.png" width="25" height="25" alt="linkedin-logo"></a>&nbsp;
 <a href="https://stackoverflow.com/users/13944164/giviko"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Stack_Overflow_icon.svg/500px-Stack_Overflow_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="25" height="25" alt="stack-overflow-logo"></a>&nbsp;
-<a href="https://leetcode.com/u/giviko/"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="25" height="25" alt="leetcode-logo"></a>&nbsp;
-<a href="https://www.npmjs.com/~givik0"><img src="https://i.pinimg.com/736x/09/38/9b/09389b5e513388b69517f6505635eff2.jpg" width="25" height="25" alt="npm-logo"></a>
 <a href="https://www.instagram.com/gv0069"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/1280px-Instagram_icon.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="25" height="25" alt="instagram-logo"></a>&nbsp;
-<a href="https://www.youtube.com/@giviko1709"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/3840px-YouTube_full-color_icon_%282017%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="25" height="25" alt="youtube-logo"></a>&nbsp;
-<a href="https://mastodon.social/@giviko"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Mastodon_Logotype_%28Simple%29.svg/1280px-Mastodon_Logotype_%28Simple%29.svg.png" width="25" height="25" alt="mastodon-logo"></a>&nbsp;
 <a href="https://pixelfed.social/@giviko"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Pixelfed_logo_multicolor_%28September_2018%29.svg/1280px-Pixelfed_logo_multicolor_%28September_2018%29.svg.png" width="25" height="25" alt="pixelfed-logo"></a>&nbsp;
-<a href="https://odysee.com/@giviko:c4abf0d520"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Odysee_Logo.svg/1280px-Odysee_Logo.svg.png" width="25" height="25" alt="odysee-logo"></a>
 
-<!--<a href="https://gitlab.com/givikuna"><img src="https://images.icon-icons.com/2699/PNG/512/gitlab_logo_icon_169112.png" width="25" height="25" alt="gitlab-logo"></a>&nbsp;-->
+<!--
+<a href="https://gitlab.com/givikuna"><img src="https://images.icon-icons.com/2699/PNG/512/gitlab_logo_icon_169112.png" width="25" height="25" alt="gitlab-logo"></a>&nbsp;
+<a href="https://www.npmjs.com/~givik0"><img src="https://i.pinimg.com/736x/09/38/9b/09389b5e513388b69517f6505635eff2.jpg" width="25" height="25" alt="npm-logo"></a>
+<a href="https://mastodon.social/@giviko"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Mastodon_Logotype_%28Simple%29.svg/1280px-Mastodon_Logotype_%28Simple%29.svg.png" width="25" height="25" alt="mastodon-logo"></a>&nbsp;
+<a href="https://odysee.com/@giviko:c4abf0d520"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Odysee_Logo.svg/1280px-Odysee_Logo.svg.png" width="25" height="25" alt="odysee-logo"></a>
+<a href="https://www.youtube.com/@giviko1709"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/3840px-YouTube_full-color_icon_%282017%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="25" height="25" alt="youtube-logo"></a>&nbsp;
+<a href="https://leetcode.com/u/giviko/"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="25" height="25" alt="leetcode-logo"></a>&nbsp;
+-->
 
 - rutgers 2028 (math&cs, physics minor)
 - see about me and my work at: [https://givikuna.github.io/](https://givikuna.github.io/)
 <!-- - working with [Amphiseum](http://amphiseum.dev/) -->
 
 ### Projects
-- [loid](https://github.com/Loid-Project/loid): multi-paradigm programming language implementing a dependent type system with oop principles, written in rust (design)
-- [nixp](https://github.com/givikuna/nixp): a lisp-like typed programming language that compiles to nix written in odin (design)
+- [loid](https://github.com/Loid-Project/loid): multi-paradigm programming language implementing a dependent type system with oop principles, written in rust (scaffolding)
+- [nixp](https://github.com/givikuna/nixp): a lisp-like typed programming language that compiles to nix written in odin (prototype)
 - [ynternals](https://github.com/givikuna/ynternals): declarative symmetric-key encryption secrets management system for nixos (stable)
 - [aigest](https://github.com/givikuna/aigest): git repo ingestion tool written in groovy (stable)
 - [mwaune](https://github.com/givikuna/mwaune): book reader using git forges as compressed & encrypted storage, written in rust/tauri & svelte/ts (alpha)
 - [orthos](https://github.com/givikuna/orthos): javascript/livescript utility library for lists, strings, types, io, math, and physics (alpha)
 
-### Flakes
+### Nix
 - [nixfiles](https://github.com/givikuna/nixfiles): personal multi-host nix config repo managing home servers, personal computers, and cloud servers (evergreen).
 - [ysyldur](https://github.com/givikuna/ysyldur): a nix flake for managing linux kernel parameters, sysctls, kernel variants and versions for NixOS systems (active beta)
 - [gvpkgs](https://github.com/givikuna/gvpkgs): nix package repository for testing future packages for nixpkgs and version updates (active beta)
-- [ygrps](https://github.com/givikuna/ygrps): system for managing nix host groups for large multi-host nix configurations (stable)
-- [mkScript](https://github.com/givikuna/nix-mkScript): nix script-creation flake for flake environments (stable)
 - [gitboy](https://github.com/givikuna/gitboy): declarative repository management tool in rust (beta)
+- [mkScript](https://github.com/givikuna/nix-mkScript): nix script-creation flake for flake environments (stable)
+- [ygrps](https://github.com/givikuna/ygrps): system for managing nix host groups for large multi-host nix configurations (stable)
 - [nixtants](https://github.com/givikuna/nixtants): nix flake for free-form nix constants management (stable)
 
 ### Shell Tools
@@ -51,9 +53,15 @@
 - [keti-portfolio](https://github.com/givikuna/keto-portfolio): photography portfolio website with a custom cms in typescript with astro/svelte frontend (alpha)
 - [givikuna.github.io](https://github.com/givikuna/givikuna.github.io): personal portfolio website written in astro (evergreen)
 
+### Future Projects
+- [arkonavt](https://github.com/givikuna/arkonavt): terminal-based batteries included IDE in typescript (design)
+- [wyrten](https://github.com/givikuna/wyrten): nixos local-ai orchestration tool (design)
+- [yqaris](https://github.com/givikuna/yqaris): git repository mirror backup service for nixos (design)
+
 ### Taxonomy
 - `design`: theory/spec only, no working code
-- `scaffold`: code exists, nothing works yet
+- `scaffolding`: code exists, nothing works yet
+- `prototype`: parts of the code work, architecture is planned and functional
 - `alpha`: runs, but incomplete, not yet daily-drivable
 - `beta`: usable, possibly missing some features, and not fully tested
 - `active beta`: usable, under very active dev and subject to many changes before stabilized
@@ -61,14 +69,6 @@
 - `evergreen`: stable but intentionally always changing (living doc)
 - `dormant`: works, not actively maintained
 - `archived`: frozen
-
-<!--
-
-- [arkonavt](https://github.com/givikuna/arkonavt): terminal-based batteries included IDE in typescript (WIP)
-- [wyrten](https://github.com/givikuna/wyrten): nixos local-ai orchestration tool (WIP)
-- [yqaris](https://github.com/givikuna/yqaris): git repository mirror backup service for nixos (WiP)
-
--->
 
 <!--
 
