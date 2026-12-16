@@ -1,0 +1,298 @@
+<svg width="350" height="567" viewBox="0 0 350 567" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="descId">
+        <title id="titleId"/>
+        <desc id="descId"/>
+        <style>
+          .header {
+            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+            fill: #fabd2f;
+            animation: fadeInAnimation 0.8s ease-in-out forwards;
+          }
+          @supports(-moz-appearance: auto) {
+            /* Selector detects Firefox */
+            .header { font-size: 15.5px; }
+          }
+          
+    @keyframes slideInAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: calc(100%-100px);
+      }
+    }
+    @keyframes growWidthAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: 100%;
+      }
+    }
+    .stat {
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #8ec07c;
+    }
+    @supports(-moz-appearance: auto) {
+      /* Selector detects Firefox */
+      .stat { font-size:12px; }
+    }
+    .bold { font-weight: 700 }
+    .lang-name {
+      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #8ec07c;
+    }
+    .stagger {
+      opacity: 0;
+      animation: fadeInAnimation 0.3s ease-in-out forwards;
+    }
+    #rect-mask rect{
+      animation: slideInAnimation 1s ease-in-out forwards;
+    }
+    .lang-progress{
+      animation: growWidthAnimation 0.6s ease-in-out forwards;
+    }
+    
+
+          
+      /* Animations */
+      @keyframes scaleInAnimation {
+        from {
+          transform: translate(-5px, 5px) scale(0);
+        }
+        to {
+          transform: translate(-5px, 5px) scale(1);
+        }
+      }
+      @keyframes fadeInAnimation {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+    
+          
+        </style>
+
+        
+
+        <rect data-testid="card-bg" x="0.5" y="0.5" rx="4.5" height="99%" stroke="#e4e2e2" width="349" fill="#282828" stroke-opacity="1"/>
+
+        
+      <g data-testid="card-title" transform="translate(25, 35)">
+        <g transform="translate(0, 0)">
+      <text x="0" y="0" class="header" data-testid="header">Most Used Languages</text>
+    </g>
+      </g>
+    
+
+        <g data-testid="main-card-body" transform="translate(0, 55)">
+          
+    <svg data-testid="lang-items" x="25">
+      
+    <g transform="translate(0, 0)">
+      <g transform="translate(0, 0)">
+        <g transform="translate(0, 0)">
+    <g class="stagger" style="animation-delay: 450ms">
+      <circle cx="5" cy="6" r="5" fill="#7e7eff"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Nix 19.76%
+      </text>
+    </g>
+  </g><g transform="translate(0, 32)">
+    <g class="stagger" style="animation-delay: 600ms">
+      <circle cx="5" cy="6" r="5" fill="#dea584"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Rust 16.07%
+      </text>
+    </g>
+  </g><g transform="translate(0, 64)">
+    <g class="stagger" style="animation-delay: 750ms">
+      <circle cx="5" cy="6" r="5" fill="#3178c6"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        TypeScript 14.59%
+      </text>
+    </g>
+  </g><g transform="translate(0, 96)">
+    <g class="stagger" style="animation-delay: 900ms">
+      <circle cx="5" cy="6" r="5" fill="#ff3e00"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Svelte 14.21%
+      </text>
+    </g>
+  </g><g transform="translate(0, 128)">
+    <g class="stagger" style="animation-delay: 1050ms">
+      <circle cx="5" cy="6" r="5" fill="#499886"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        LiveScript 5.37%
+      </text>
+    </g>
+  </g><g transform="translate(0, 160)">
+    <g class="stagger" style="animation-delay: 1200ms">
+      <circle cx="5" cy="6" r="5" fill="#3c5caa"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Racket 5.17%
+      </text>
+    </g>
+  </g><g transform="translate(0, 192)">
+    <g class="stagger" style="animation-delay: 1350ms">
+      <circle cx="5" cy="6" r="5" fill="#4298b8"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Groovy 4.32%
+      </text>
+    </g>
+  </g><g transform="translate(0, 224)">
+    <g class="stagger" style="animation-delay: 1500ms">
+      <circle cx="5" cy="6" r="5" fill="#555555"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        C 4.06%
+      </text>
+    </g>
+  </g><g transform="translate(0, 256)">
+    <g class="stagger" style="animation-delay: 1650ms">
+      <circle cx="5" cy="6" r="5" fill="#b07219"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Java 3.91%
+      </text>
+    </g>
+  </g><g transform="translate(0, 288)">
+    <g class="stagger" style="animation-delay: 1800ms">
+      <circle cx="5" cy="6" r="5" fill="#db5855"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Clojure 2.58%
+      </text>
+    </g>
+  </g><g transform="translate(0, 320)">
+    <g class="stagger" style="animation-delay: 1950ms">
+      <circle cx="5" cy="6" r="5" fill="#ff5a03"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Astro 2.15%
+      </text>
+    </g>
+  </g><g transform="translate(0, 352)">
+    <g class="stagger" style="animation-delay: 2100ms">
+      <circle cx="5" cy="6" r="5" fill="#00ADD8"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Go 1.91%
+      </text>
+    </g>
+  </g><g transform="translate(0, 384)">
+    <g class="stagger" style="animation-delay: 2250ms">
+      <circle cx="5" cy="6" r="5" fill="#5e5086"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Haskell 1.83%
+      </text>
+    </g>
+  </g><g transform="translate(0, 416)">
+    <g class="stagger" style="animation-delay: 2400ms">
+      <circle cx="5" cy="6" r="5" fill="#60AFFE"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Odin 1.81%
+      </text>
+    </g>
+  </g><g transform="translate(0, 448)">
+    <g class="stagger" style="animation-delay: 2550ms">
+      <circle cx="5" cy="6" r="5" fill="#4E9906"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        Nushell 1.27%
+      </text>
+    </g>
+  </g><g transform="translate(0, 480)">
+    <g class="stagger" style="animation-delay: 2700ms">
+      <circle cx="5" cy="6" r="5" fill="#f34b7d"/>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        C++ 0.97%
+      </text>
+    </g>
+  </g>
+      </g>
+
+      <g transform="translate(125, 131)">
+        <svg width="350" height="350">
+       <g class="stagger" style="animation-delay: 600ms">
+        <path data-testid="lang-donut" size="19.76" d="M 170.2896927382381 98.34503502429695 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60" stroke="#7e7eff" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 700ms">
+        <path data-testid="lang-donut" size="16.07" d="M 160.71240577472722 152.3189313568063 A 56.66666666666667 56.66666666666667 0 0 0 170.2896927382381 98.34503502429695" stroke="#dea584" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 800ms">
+        <path data-testid="lang-donut" size="14.59" d="M 115.17144212320983 173.31360316526082 A 56.66666666666667 56.66666666666667 0 0 0 160.71240577472722 152.3189313568063" stroke="#3178c6" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 900ms">
+        <path data-testid="lang-donut" size="14.21" d="M 71.60902182122868 151.03117964289677 A 56.66666666666667 56.66666666666667 0 0 0 115.17144212320983 173.31360316526082" stroke="#ff3e00" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 1000ms">
+        <path data-testid="lang-donut" size="5.37" d="M 62.773464076607965 134.17762968124703 A 56.66666666666667 56.66666666666667 0 0 0 71.60902182122868 151.03117964289677" stroke="#499886" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 1100ms">
+        <path data-testid="lang-donut" size="5.17" d="M 60.003232593693404 116.06139799167707 A 56.66666666666667 56.66666666666667 0 0 0 62.773464076607965 134.17762968124703" stroke="#3c5caa" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 1200ms">
+        <path data-testid="lang-donut" size="4.32" d="M 62.24010182107074 100.89136476086301 A 56.66666666666667 56.66666666666667 0 0 0 60.003232593693404 116.06139799167707" stroke="#4298b8" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 1300ms">
+        <path data-testid="lang-donut" size="4.06" d="M 67.98214706112458 87.6678966601871 A 56.66666666666667 56.66666666666667 0 0 0 62.24010182107074 100.89136476086301" stroke="#555555" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 1400ms">
+        <path data-testid="lang-donut" size="3.91" d="M 76.49670370885326 76.69811419001311 A 56.66666666666667 56.66666666666667 0 0 0 67.98214706112458 87.6678966601871" stroke="#b07219" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 1500ms">
+        <path data-testid="lang-donut" size="2.58" d="M 83.47416006100255 70.73880348597802 A 56.66666666666667 56.66666666666667 0 0 0 76.49670370885326 76.69811419001311" stroke="#db5855" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 1600ms">
+        <path data-testid="lang-donut" size="2.15" d="M 89.96203538191443 66.68693298333714 A 56.66666666666667 56.66666666666667 0 0 0 83.47416006100255 70.73880348597802" stroke="#ff5a03" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 1700ms">
+        <path data-testid="lang-donut" size="1.91" d="M 96.13772922007578 63.84930362736804 A 56.66666666666667 56.66666666666667 0 0 0 89.96203538191443 66.68693298333714" stroke="#00ADD8" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 1800ms">
+        <path data-testid="lang-donut" size="1.83" d="M 102.33297390670742 61.842799938988634 A 56.66666666666667 56.66666666666667 0 0 0 96.13772922007578 63.84930362736804" stroke="#5e5086" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 1900ms">
+        <path data-testid="lang-donut" size="1.81" d="M 108.64701559001477 60.57035388481025 A 56.66666666666667 56.66666666666667 0 0 0 102.33297390670742 61.842799938988634" stroke="#60AFFE" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 2000ms">
+        <path data-testid="lang-donut" size="1.27" d="M 113.14407238564614 60.10959424736236 A 56.66666666666667 56.66666666666667 0 0 0 108.64701559001477 60.57035388481025" stroke="#4E9906" fill="none" stroke-width="12">
+        </path>
+      </g>
+      
+       <g class="stagger" style="animation-delay: 2100ms">
+        <path data-testid="lang-donut" size="0.97" d="M 116.595457251927 60.000044742200735 A 56.66666666666667 56.66666666666667 0 0 0 113.14407238564614 60.10959424736236" stroke="#f34b7d" fill="none" stroke-width="12">
+        </path>
+      </g>
+      </svg>
+      </g>
+    </g>
+  
+    </svg>
+  
+        </g>
+      </svg>

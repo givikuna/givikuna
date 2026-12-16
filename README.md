@@ -1,6 +1,7 @@
 # hello
 
 ## it's givi
+
 <a href="https://github.com/givikuna"><img src="https://cdn.worldvectorlogo.com/logos/github-icon-2.svg" width="25" height="25" alt="github-logo"></a>&nbsp;
 <a href="https://codeberg.org/giviko"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Codeberg_Logo.svg/1280px-Codeberg_Logo.svg.png" width="25" height="25" alt="codeberg-logo"></a>&nbsp;
 <a href="https://www.linkedin.com/in/givi-tsvariani-072355169/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/1280px-LinkedIn_icon.svg.png" width="25" height="25" alt="linkedin-logo"></a>&nbsp;
@@ -21,7 +22,11 @@
 - see about me and my work at: [https://givikuna.github.io/](https://givikuna.github.io/)
 <!-- - working with [Amphiseum](http://amphiseum.dev/) -->
 
+<img src="./img/stats.svg">
+<img src="./img/top-langs.svg">
+
 ### Projects
+
 - [loid](https://github.com/Loid-Project/loid): multi-paradigm programming language implementing a dependent type system with oop principles, written in rust (scaffolding)
 - [nixp](https://github.com/givikuna/nixp): a lisp-like typed programming language that compiles to nix written in odin (prototype)
 - [ynternals](https://github.com/givikuna/ynternals): declarative symmetric-key encryption secrets management system for nixos (stable)
@@ -30,6 +35,7 @@
 - [orthos](https://github.com/givikuna/orthos): javascript/livescript utility library for lists, strings, types, io, math, and physics (alpha)
 
 ### Nix
+
 - [nixfiles](https://github.com/givikuna/nixfiles): personal multi-host nix config repo managing home servers, personal computers, and cloud servers (evergreen).
 - [ysyldur](https://github.com/givikuna/ysyldur): a nix flake for managing linux kernel parameters, sysctls, kernel variants and versions for NixOS systems (active beta)
 - [gvpkgs](https://github.com/givikuna/gvpkgs): nix package repository for testing future packages for nixpkgs and version updates (active beta)
@@ -39,26 +45,31 @@
 - [nixtants](https://github.com/givikuna/nixtants): nix flake for free-form nix constants management (stable)
 
 ### Shell Tools
+
 - [narancia](https://github.com/givikuna/narancia): shell utility for printing out filetrees written in LiveScript (design)
 - [xiu](https://github.com/givikuna/xiu): shell utility for switching between project devboxes efficiently and declaratively, written in purescript (design)
 - [zptr](https://github.com/givikuna/zptr): shell utility written in ruby for jumping around your file system faster (active beta)
 - [gh-api-cli](https://github.com/givikuna/gh-api-cli): github api cli interface in haskell (beta)
 
 ### School
+
 - [acrithis](https://github.com/givikuna/acrithis): nix-inspired immutable database for lean4 proofs as a knowledge base for LLMs doing math proofs, written in rust (scaffold)
 - [comp-prog](https://github.com/givikuna/comp-prog): answers to some programming challenges I've done (evergreen)
 - [ru-cs214](https://github.com/givikuna/ru-cs214): projects for a systems programming course taken at rutgers (archived)
 
 ### Web
+
 - [keti-portfolio](https://github.com/givikuna/keto-portfolio): photography portfolio website with a custom cms in typescript with astro/svelte frontend (alpha)
 - [givikuna.github.io](https://github.com/givikuna/givikuna.github.io): personal portfolio website written in astro (evergreen)
 
 ### Future Projects
+
 - [arkonavt](https://github.com/givikuna/arkonavt): terminal-based batteries included IDE in typescript (design)
 - [wyrten](https://github.com/givikuna/wyrten): nixos local-ai orchestration tool (design)
 - [yqaris](https://github.com/givikuna/yqaris): git repository mirror backup service for nixos (design)
 
 ### Taxonomy
+
 - `design`: theory/spec only, no working code
 - `scaffolding`: code exists, nothing works yet
 - `prototype`: parts of the code work, architecture is planned and functional
@@ -91,9 +102,9 @@
 -->
 
 ### Contact
-* you can reach me at gvtsvariani@gmail.com
-* or any of my social media (although response times will vary)
 
+- you can reach me at gvtsvariani@gmail.com
+- or any of my social media (although response times will vary)
 
 <!--
 <br>
