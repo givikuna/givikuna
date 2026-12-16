@@ -22,7 +22,7 @@
 - see about me and my work at: [https://givikuna.github.io/](https://givikuna.github.io/)
 <!-- - working with [Amphiseum](http://amphiseum.dev/) -->
 
-<img src="./img/stats.svg">
+<p><img src="./img/stats.svg">&nbsp;&nbsp;&nbsp;&nbsp;<img src="./img/top-langs2.svg"></p>
 
 ### Projects
 
@@ -112,4 +112,3 @@
 
 <br>
 -->
-<img src="./img/top-langs2.svg">
