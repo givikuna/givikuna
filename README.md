@@ -112,4 +112,4 @@
 
 <br>
 -->
-<img src="./img/top-langs.svg">
+<img src="./img/top-langs2.svg">
