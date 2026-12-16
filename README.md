@@ -23,7 +23,6 @@
 <!-- - working with [Amphiseum](http://amphiseum.dev/) -->
 
 <img src="./img/stats.svg">
-<img src="./img/top-langs.svg">
 
 ### Projects
 
@@ -113,3 +112,4 @@
 
 <br>
 -->
+<img src="./img/top-langs.svg">
