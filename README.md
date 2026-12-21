@@ -4,6 +4,7 @@
 
 <a href="https://github.com/givikuna"><img src="https://cdn.worldvectorlogo.com/logos/github-icon-2.svg" width="25" height="25" alt="github-logo"></a>&nbsp;
 <a href="https://codeberg.org/giviko"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Codeberg_Logo.svg/1280px-Codeberg_Logo.svg.png" width="25" height="25" alt="codeberg-logo"></a>&nbsp;
+<a href="https://tangled.org/givi.tngl.sh"><img src="https://avatar.tangled.sh/e0e5f3c79065f994784e88013901408d166b8fdaefbb684225c96810d38e000d/did:plc:wshs7t2adsemcrrd4snkeqli?size=320" width="25" height="25" alt="tangled-logo"></a>&nbsp;
 <a href="https://www.linkedin.com/in/givi-tsvariani-072355169/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/1280px-LinkedIn_icon.svg.png" width="25" height="25" alt="linkedin-logo"></a>&nbsp;
 <a href="https://stackoverflow.com/users/13944164/giviko"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Stack_Overflow_icon.svg/500px-Stack_Overflow_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="25" height="25" alt="stack-overflow-logo"></a>&nbsp;
 <a href="https://www.instagram.com/gv0069"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/1280px-Instagram_icon.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="25" height="25" alt="instagram-logo"></a>&nbsp;
