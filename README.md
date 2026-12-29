@@ -39,7 +39,7 @@
 <a href="https://go.dev"><img src="logo/go.png" width="35" height="35"></a>
 <a href="https://odin-lang.org"><img src="logo/odin.png" width="35" height="35"></a>
 <a href="https://gleam.run/"><img src="logo/gleam.png" width="35" height="35"></a>
-<a href="https://lean-lang.org"><img src="logo/lean.png" width="35" height="35"></a>
+<a href="https://lean-lang.org"><img src="logo/lean-nice.png" width="35" height="35"></a>
 <a href="https://www.latex-project.org"><img src="logo/latex.png" width="35" height="35"></a>
 <a href="https://typst.app"><img src="logo/typst.png" width="35" height="35"></a>
 
