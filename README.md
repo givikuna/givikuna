@@ -60,6 +60,7 @@ These are smaller quicker projects and tools I made in my downtime that I still 
 These were made for the sake of me needing a tool specifically to fulfill this singular purpose, rather than as larger active projects
 
 - [orthos](https://github.com/givikuna/orthos): javascript/livescript utility library for lists, strings, types, io, math, and physics (alpha)
+- [cconvert](https://github.com/givikuna/cconvert): terminal color conversion tool written in OCaml (scaffold)
 - [gitboy](https://github.com/givikuna/gitboy): declarative repository management tool in rust (beta)
 - [mkScript](https://github.com/givikuna/nix-mkScript): nix script-creation flake for flake environments (stable)
 - [ygrps](https://github.com/givikuna/ygrps): system for managing nix host groups for large multi-host nix configurations (stable)
