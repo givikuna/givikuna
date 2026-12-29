@@ -32,6 +32,8 @@ These are the projects I'm focusing the most heavily on the development of
 - [loid](https://github.com/Loid-Project/loid): multi-paradigm programming language implementing a dependent type system with oop principles, written in rust (scaffolding)
 - [nixp](https://github.com/givikuna/nixp): a lisp-like typed programming language that compiles to nix written in odin (prototype)
 - [acrithis](https://github.com/givikuna/acrithis): nix-inspired immutable database for lean4 proofs as a knowledge base for LLMs doing math proofs, written in rust (scaffold)
+- [shellhaven](https://github.com/Amphiseum/shellhaven): dev container management tool built on top of docker and nix in OCaml under Amphiseum (design)
+- [shellhaven studio](https://github.com/Amphiseum/shellhaven-studio): extensible IDE for Shellhaven built on top of tauri, vue, and astro (scaffold)
 
 ### Completed Projects
 
