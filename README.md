@@ -76,9 +76,10 @@ These are the projects I'm focusing the most heavily on the development of
 Some of these projects are either fully complete and maintained, or are still receiving major updates but are no longer my main focus on development
 
 - [ynternals](https://github.com/givikuna/ynternals): declarative symmetric-key encryption secrets management system for nixos in Go (stable)
-- [mwaune](https://github.com/givikuna/mwaune): book reader using git forges as compressed & encrypted storage, written in rust/tauri & svelte/ts (alpha)
+- [mwaune](https://github.com/givikuna/mwaune): book reader using git forges as compressed & encrypted storage, written in rust/tauri & svelte/ts (beta)
 - [aigest](https://github.com/givikuna/aigest): git repo ingestion tool written in groovy (stable)
 - [ysyldur](https://github.com/givikuna/ysyldur): a nix flake for managing linux kernel parameters, sysctls, kernel variants and versions for NixOS systems (active beta)
+- [ygrps](https://github.com/givikuna/ygrps): system for managing nix host groups for large multi-host nix configurations (stable)
 - [xiu](https://github.com/givikuna/xiu): shell utility for switching between project devboxes efficiently and declaratively, written in haskell (beta)
 
 ### Evergreen Projects
@@ -98,10 +99,9 @@ These are smaller quicker projects and tools I made in my downtime that I still 
 These were made for the sake of me needing a tool specifically to fulfill this singular purpose, rather than as larger active projects
 
 - [orthos](https://github.com/givikuna/orthos): javascript/livescript utility library for lists, strings, types, io, math, and physics (alpha)
-- [cconvert](https://github.com/givikuna/cconvert): terminal color conversion tool written in OCaml (scaffold)
+- [cconvert](https://github.com/givikuna/cconvert): terminal color conversion tool written in OCaml (alpha)
 - [gitboy](https://github.com/givikuna/gitboy): declarative repository management tool in rust (beta)
 - [mkScript](https://github.com/givikuna/nix-mkScript): nix script-creation flake for flake environments (stable)
-- [ygrps](https://github.com/givikuna/ygrps): system for managing nix host groups for large multi-host nix configurations (stable)
 - [nixtants](https://github.com/givikuna/nixtants): nix flake for free-form nix constants management (stable)
 - [narancia](https://github.com/givikuna/narancia): shell utility for printing out filetrees written in LiveScript (stable)
 - [zptr](https://github.com/givikuna/zptr): shell utility written in ruby for jumping around your file system faster (active beta)
