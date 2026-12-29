@@ -19,6 +19,43 @@
 <a href="https://leetcode.com/u/giviko/"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="25" height="25" alt="leetcode-logo"></a>&nbsp;
 -->
 
+<a href="https://www.typescriptlang.org"><img src="logo/ts.png" width="27" height="27"></a>
+<a href="https://www.python.org"><img src="logo/python.png" width="27" height="27"></a>
+<a href="https://rust-lang.org"><img src="logo/rust.png" width="27" height="27"></a>
+<a href="https://racket-lang.org"><img src="logo/rkt.png" width="27" height="27"></a>
+<a href="https://ocaml.org/"><img src="logo/ocaml.png" width="27" height="27"></a>
+<a href="https://www.haskell.org"><img src="logo/haskell.png" width="27" height="27"></a>
+<a href="https://go.dev"><img src="logo/gi.png" width="27" height="27"></a>
+<a href="https://odin-lang.org"><img src="logo/odin.png" width="27" height="27"></a>
+<a href="https://gleam.run/"><img src="logo/gleam.png" width="27" height="27"></a>
+<a href="https://lean-lang.org"><img src="logo/lean.png" width="27" height="27"></a>
+<a href="https://www.latex-project.org"><img src="logo/latex.png" width="27" height="27"></a>
+<a href="https://typst.app"><img src="logo/typst.png" width="27" height="27"></a>
+
+<a href="https://en.wikipedia.org/wiki/Linux"><img src="logo/linux.png" width="27" height="27"></a>
+<a href="https://elv.sh"><img src="logo/elv.png" width="27" height="27"></a>
+<a href="https://www.nushell.sh/"><img src="logo/ts.png" width="27" height="27"></a>
+<a href="https://nixos.org"><img src="logo/nix.png" width="27" height="27"></a>
+<a href="https://www.gnu.org/software/bash"><img src="logo/bash.png" width="27" height="27"></a>
+<a href="https://ubuntu.com"><img src="logo/ubuntu.png" width="27" height="27"></a>
+<a href="https://www.proxmox.com/en"><img src="logo/proxmox.png" width="27" height="27"></a>
+
+<a href="https://svelte.dev"><img src="logo/svelte.png" width="27" height="27"></a>
+<a href="https://astro.build"><img src="logo/astro.png" width="27" height="27"></a>
+<a href="https://vuejs.org/"><img src="logo/vuejs.png" width="27" height="27"></a>
+<a href="https://jquery.com"><img src="logo/jquery.png" width="27" height="27"></a>
+<a href="https://github.com/lustre-labs"><img src="logo/lustre.png" width="27" height="27"></a>
+<a href="https://vite.dev"><img src="logo/vite.png" width="27" height="27"></a>
+<a href="https://webpack.js.org"><img src="logo/webpack.png" width="27" height="27"></a>
+<a href="https://v2.tauri.app"><img src="logo/tauri.png" width="27" height="27"></a>
+<a href="https://expressjs.com"><img src="logo/express.png" width="27" height="27"></a>
+
+<!-->
+
+<a href=""><img src="logo/ts.png" width="27" height="27"></a>
+<a href=""><img src="logo/ts.png" width="27" height="27"></a>
+-->
+
 - rutgers 2028 (math&cs, physics minor)
 - see about me and my work at: [https://givikuna.github.io/](https://givikuna.github.io/)
 <!-- - working with [Amphiseum](http://amphiseum.dev/) -->
