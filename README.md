@@ -43,14 +43,6 @@
 <a href="https://www.latex-project.org"><img src="logo/latex.png" width="27" height="27"></a>
 <a href="https://typst.app"><img src="logo/typst.png" width="27" height="27"></a>
 
-<a href="https://en.wikipedia.org/wiki/Linux"><img src="logo/linux.png" width="27" height="27"></a>
-<a href="https://elv.sh"><img src="logo/elv.png" width="27" height="27"></a>
-<a href="https://www.nushell.sh/"><img src="logo/ts.png" width="27" height="27"></a>
-<a href="https://nixos.org"><img src="logo/nix.png" width="27" height="27"></a>
-<a href="https://www.gnu.org/software/bash"><img src="logo/bash.png" width="27" height="27"></a>
-<a href="https://ubuntu.com"><img src="logo/ubuntu.png" width="27" height="27"></a>
-<a href="https://www.proxmox.com/en"><img src="logo/proxmox.png" width="27" height="27"></a>
-
 <a href="https://svelte.dev"><img src="logo/svelte.png" width="27" height="27"></a>
 <a href="https://astro.build"><img src="logo/astro.png" width="27" height="27"></a>
 <a href="https://vuejs.org/"><img src="logo/vuejs.png" width="27" height="27"></a>
@@ -60,6 +52,14 @@
 <a href="https://webpack.js.org"><img src="logo/webpack.png" width="27" height="27"></a>
 <a href="https://v2.tauri.app"><img src="logo/tauri.png" width="27" height="27"></a>
 <a href="https://expressjs.com"><img src="logo/express.png" width="27" height="27"></a>
+
+<a href="https://en.wikipedia.org/wiki/Linux"><img src="logo/linux.png" width="27" height="27"></a>
+<a href="https://elv.sh"><img src="logo/elv.png" width="27" height="27"></a>
+<a href="https://www.nushell.sh/"><img src="logo/ts.png" width="27" height="27"></a>
+<a href="https://nixos.org"><img src="logo/nix.png" width="27" height="27"></a>
+<a href="https://www.gnu.org/software/bash"><img src="logo/bash.png" width="27" height="27"></a>
+<a href="https://ubuntu.com"><img src="logo/ubuntu.png" width="27" height="27"></a>
+<a href="https://www.proxmox.com/en"><img src="logo/proxmox.png" width="27" height="27"></a>
 
 ### Current Projects
 
