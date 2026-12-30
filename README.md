@@ -30,6 +30,8 @@
 
 <p><img src="./img/stats.svg">&nbsp;&nbsp;&nbsp;&nbsp;<img src="./img/top-langs2.svg"></p>
 
+<br><br>
+
 <a href="https://www.typescriptlang.org"><img src="logo/ts.png" width="35" height="35"></a>
 <a href="https://www.python.org"><img src="logo/python.png" width="35" height="35"></a>
 <a href="https://rust-lang.org"><img src="logo/rust.png" width="35" height="35"></a>
@@ -61,15 +63,23 @@
 <a href="https://ubuntu.com"><img src="logo/ubuntu.png" width="35" height="35"></a>
 <a href="https://www.proxmox.com/en"><img src="logo/proxmox.png" width="35" height="35"></a>
 
+<br><br>
+
 ### Current Projects
 
 These are the projects I'm focusing the most heavily on the development of
 
 - [loid](https://github.com/Loid-Project/loid): multi-paradigm programming language implementing a dependent type system with oop principles, written in rust (scaffolding)
+  - As a part of the Loid Project
 - [nixp](https://github.com/givikuna/nixp): a lisp-like typed programming language that compiles to nix written in odin (prototype)
 - [acrithis](https://github.com/givikuna/acrithis): nix-inspired immutable database for lean4 proofs as a knowledge base for LLMs doing math proofs, written in rust (scaffold)
+  - As a part of a research project at Rutgers
+- [felarx](https://github.com/givikuna/felarx): self-hostable project, team, and task tracking and management tool
+  - As a part of Amphiseum's work
 - [shellhaven](https://github.com/Amphiseum/shellhaven): dev container management tool built on top of docker and nix in OCaml under Amphiseum (design)
+  - As a part of Amphiseum's work
 - [shellhaven studio](https://github.com/Amphiseum/shellhaven-studio): extensible IDE for Shellhaven built on top of tauri, vue, and astro (scaffold)
+  - As a part of Amphiseum's work
 
 ### Completed Projects
 
